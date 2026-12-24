@@ -1,3 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/mark.svg">
+  <img alt="hvcp" src="assets/mark.svg" width="112">
+</picture>
+
 # hvcp
 
 hvcp renders the human value contribution and prosperity mark when a page loads. add the mark and the embed script to a page that you publish.
