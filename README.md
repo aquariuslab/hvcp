@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/mark.svg">
-  <img alt="hvcp" src="assets/mark.svg" width="112">
+  <img alt="hvcp" src="assets/avatar.png" width="112">
 </picture>
 
 # hvcp
